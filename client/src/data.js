@@ -1,3 +1,15 @@
+// PROFILE
+export const profile = {
+  name: "Aman Singh Patel",
+  role: "AI / ML ENGINEERING STUDENT",
+  headline: "Building useful AI systems,\nfrom retrieval to agents.",
+  intro: "I work across machine learning, generative AI and backend engineering. My interests include LLM-powered applications, retrieval-augmented generation and multi-agent workflows.",
+  email: "amann.singh.patel@gmail.com",
+  github: "https://github.com/siraman0177",
+  linkedin: "https://www.linkedin.com/in/aman-singh-patel-0b3a2127b/",
+};
+
+// PROJECTS
 export const projects = [
   {
     number: "01",
@@ -63,6 +75,7 @@ export const projects = [
   }
 ];
 
+// RESEARCH
 export const research = [
   {
     number: "01",
@@ -87,4 +100,33 @@ export const research = [
       "Found that chunking performance is model-dependent. Fixed-size chunking demonstrated greater overall stability, while semantic and recursive strategies showed different strengths across models."
     ]
   }
+];
+
+// TECHNOLOGIES
+export const technologies = [
+  ["Python", "python"],
+  ["C / C++", "code"],
+  ["SQL", "database"],
+  ["PyTorch", "pytorch"],
+  ["Scikit-learn", "brain"],
+  ["NumPy", "numpy"],
+  ["Pandas", "pandas"],
+  ["LangChain", "chain"],
+  ["LangGraph", "workflow"],
+  ["Hugging Face", "huggingface"],
+  ["FastAPI", "fastapi"],
+  ["PostgreSQL", "postgres"],
+  ["MySQL", "database"],
+  ["Pinecone", "database"],
+  ["FAISS", "search"],
+  ["Ollama", "cpu"],
+  ["MCP", "network"],
+  ["Git", "git"],
+  ["GitHub", "github"],
+  ["Jupyter Notebook", "notebook"],
+  ["Google Colab", "colab"],
+  ["VS Code", "code"],
+  ["Pydantic", "shield"],
+  ["REST APIs", "api"],
+  ["JWT / OAuth2", "lock"]
 ];
